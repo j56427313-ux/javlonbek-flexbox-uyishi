@@ -1,0 +1,103 @@
+body {
+    background-color: #343C56;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+
+
+}
+
+li {
+    list-style: none;
+    background-color: red;
+    padding: 20px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.rasmbola>img {
+    width: 400px;
+    height: 200px;
+    margin-top: 50px;
+}
+
+.rasmbola2 {
+    background-image: url("./rasm2.png");
+    width: 400px;
+    height: 200px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+
+.rasm {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.rasmbola2>img {
+    width: 120px;
+    height: 120px;
+
+}
+
+.h1>p {
+    background-color: black;
+    color: white;
+    width: 264px;
+    height: 118px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+
+}
+
+.h1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.pp {
+    background-color: #61FF00;
+    width: 300px;
+    height: 109px;
+
+}
+
+.pota {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.pbola {
+    background-color: red;
+    width: 400px;
+    height: 200px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
